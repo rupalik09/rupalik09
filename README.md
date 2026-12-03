@@ -79,6 +79,10 @@ Machine Learning application that classifies and predicts land-cover changes usi
 - Multiple ML model implementation.
 - Land-cover change analysis.
 - Future land-cover prediction.
+### 🌳 Urban Green Spaces
+Collaborative project on urban green spaces and land-cover analysis.
+
+🔗 [View Project on GitHub](https://github.com/darekarbro/Urban-Green-Spaces)
 
 ### 2. Dynamic E-Commerce Website 🛒
 
@@ -91,6 +95,11 @@ Full-stack e-commerce platform developed using Laravel.
 - Product management.
 - Shopping cart.
 - Order processing.
+### 🛒 Product Listing Website
+
+A web-based project for displaying and managing product listings.
+
+🔗 [View Project on GitHub](https://github.com/rupalik09/Product-listing-Website)
 
 ### 3. CareerPilot – Career & Placement Management 🎯
 
