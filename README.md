@@ -125,6 +125,8 @@ ESP32-based IoT system for classroom automation and environmental monitoring.
 - Environmental monitoring.
 - Automated classroom lighting.
 
+**GitHub Repository:** [View Smart Classroom](YOUR_REPOSITORY_URL)
+
 ### 5. Crop Stress Detection 🌱
 
 IoT-based system designed to monitor soil conditions and identify potential crop stress.
