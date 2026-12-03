@@ -79,9 +79,8 @@ Machine Learning application that classifies and predicts land-cover changes usi
 - Multiple ML model implementation.
 - Land-cover change analysis.
 - Future land-cover prediction.
-### 🌳 Urban Green Spaces
-Collaborative project on urban green spaces and land-cover analysis.
 
+**GitHub Repository:**
 🔗 [View Project on GitHub](https://github.com/darekarbro/Urban-Green-Spaces)
 
 ### 2. Dynamic E-Commerce Website 🛒
@@ -95,10 +94,8 @@ Full-stack e-commerce platform developed using Laravel.
 - Product management.
 - Shopping cart.
 - Order processing.
-### 🛒 Product Listing Website
 
-A web-based project for displaying and managing product listings.
-
+**GitHub Repository:**
 🔗 [View Project on GitHub](https://github.com/rupalik09/Product-listing-Website)
 
 ### 3. CareerPilot – Career & Placement Management 🎯
@@ -113,18 +110,10 @@ Java-based application that helps students manage their career and placement act
 - Job application tracking.
 - Placement management.
 
-### 4. Crop Stress Detection 🌱
+**GitHub Repository:**
+[View CareerPilot](https://github.com/rupalik09/CareerPilot)
 
-IoT-based system designed to monitor soil conditions and identify potential crop stress.
-
-**Technologies:** IoT, Arduino, Soil Moisture Sensor, DHT11.
-
-**Key Features:**
-- Soil moisture monitoring.
-- Environmental monitoring.
-- Sensor-based data collection.
-
-### 5. Smart Classroom Automation 🏫
+### 4. Smart Classroom Automation 🏫
 
 ESP32-based IoT system for classroom automation and environmental monitoring.
 
@@ -135,6 +124,17 @@ ESP32-based IoT system for classroom automation and environmental monitoring.
 - Light monitoring.
 - Environmental monitoring.
 - Automated classroom lighting.
+
+### 5. Crop Stress Detection 🌱
+
+IoT-based system designed to monitor soil conditions and identify potential crop stress.
+
+**Technologies:** IoT, Arduino, Soil Moisture Sensor, DHT11.
+
+**Key Features:**
+- Soil moisture monitoring.
+- Environmental monitoring.
+- Sensor-based data collection.
 
 ---
 
